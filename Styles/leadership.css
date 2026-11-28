@@ -68,7 +68,7 @@ html {
 /* HEADER */
 
 .site-header {
-    background: var(--accent);
+    background:#b7c96e;
     position: sticky;
     top: 0;
     z-index: 1000;

@@ -35,7 +35,7 @@
 /* HEADER */
 
 .site-header {
-    background: var(--accent);
+    background: var(--lime);
     position: sticky;
     top: 0;
     z-index: 1000;
