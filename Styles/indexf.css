@@ -47,8 +47,13 @@ p { font-family: var(--body-font); font-size: 1rem; line-height: 1.8; }
 
 /* HEADER & NAVIGATION  */
 
-.site-header { background: var(b7c96e); position: sticky; top: 0; z-index: 1000; box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05); }
-
+.site-header {
+    background: #b7c96e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
 .nav-wrap { min-height: 90px; display: flex; align-items: center; justify-content: space-between; }
 
 .brand { display: flex; align-items: center; gap: 12px; }
